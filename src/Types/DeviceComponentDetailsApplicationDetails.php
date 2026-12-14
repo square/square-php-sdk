@@ -11,7 +11,7 @@ class DeviceComponentDetailsApplicationDetails extends JsonSerializableType
      * The type of application.
      * See [ApplicationType](#type-applicationtype) for possible values
      *
-     * @var ?'TERMINAL_API' $applicationType
+     * @var ?value-of<ApplicationType> $applicationType
      */
     #[JsonProperty('application_type')]
     private ?string $applicationType;
@@ -36,7 +36,7 @@ class DeviceComponentDetailsApplicationDetails extends JsonSerializableType
 
     /**
      * @param array{
-     *   applicationType?: ?'TERMINAL_API',
+     *   applicationType?: ?value-of<ApplicationType>,
      *   version?: ?string,
      *   sessionLocation?: ?string,
      *   deviceCodeId?: ?string,
@@ -52,7 +52,7 @@ class DeviceComponentDetailsApplicationDetails extends JsonSerializableType
     }
 
     /**
-     * @return ?'TERMINAL_API'
+     * @return ?value-of<ApplicationType>
      */
     public function getApplicationType(): ?string
     {
@@ -60,7 +60,7 @@ class DeviceComponentDetailsApplicationDetails extends JsonSerializableType
     }
 
     /**
-     * @param ?'TERMINAL_API' $value
+     * @param ?value-of<ApplicationType> $value
      */
     public function setApplicationType(?string $value = null): self
     {
